@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+# сгенерированные артефакты
+*.png
+*.pdf
+bench.json
+.DS_Store
+.idea/
+.vscode/
